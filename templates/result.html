@@ -1,0 +1,16 @@
+<h2>Dataset Successfully Analyzed</h2>
+
+<p><strong>Dataset ID:</strong> {{ dataset_id }}</p>
+
+<h3>Extracted Dataset Characteristics</h3>
+<ul>
+     {% for key, value in features.items() %}
+     {% if key != "dataset_id" %}
+     <li>{{ key }} : {{ value }}</li>
+     {% endif %}
+     {% endfor %}
+</ul>
+
+<p>Please save your Dataset ID to submit results later.</p>
+
+<a href="/submit">Submit Algorithm Results</a>

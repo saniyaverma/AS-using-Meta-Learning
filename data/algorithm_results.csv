@@ -1,0 +1,17 @@
+dataset_id, algorithm, accuracy, rank
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,SVM,90.38,1
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,RF,90.1,2
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,DT,89.55,3
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,KNN,78.36,4
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,BN,71.73,5
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,LR,68.8,6
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,NB,61.6,7
+365f9a2a-e318-45ba-8b92-b1abca5ef43a,KMC,31.45,8
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,SVM,86.52,1
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,LR,82.82,2
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,DT,78.64,3
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,KNN,73.87,4
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,RF,73.39,5
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,BN,73.03,6
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,NB,71.36,7
+2f0a98ab-33e8-4c93-9ebe-e71feabd9b86,KMC,55.37,8

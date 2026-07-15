@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Submit your results</title>
+</head>
+<body>
+     <h2>Submit Algorithm Results</h2>
+     
+     <form method="POST">
+          Dataset ID:<br>
+          <input type="text" name="dataset_id" required><br><br>
+     
+          <p>Enter accuracy for algorithms you tested:</p>
+     
+          SVM: <input type="number" step="0.0001" name="SVM"><br>
+          KNN: <input type="number" step="0.0001" name="KNN"><br>
+          RF: <input type="number" step="0.0001" name="RF"><br>
+          NB: <input type="number" step="0.0001" name="NB"><br>
+          DT: <input type="number" step="0.0001" name="DT"><br>
+          LR: <input type="number" step="0.0001" name="LR"><br>
+          BN: <input type="number" step="0.0001" name="BN"><br>
+          KMC: <input type="number" step="0.0001" name="KMC"><br><br>
+     
+          <button type="submit">Submit Results</button>
+     </form>
+
+</body>
+</html>
